@@ -1,0 +1,69 @@
+{
+  "status": "fresh_snapshot",
+  "source": "sina",
+  "received_at": "2026-12-10T10:12:06.898263+08:00",
+  "quotes": [
+    {
+      "symbol": "sh600838",
+      "name": "上海九百",
+      "price": 9.21,
+      "as_of": "2026-12-10T10:12:01+08:00",
+      "volume_shares": 35030818.0,
+      "volume_precision": "shares",
+      "age_seconds": 5.898
+    },
+    {
+      "symbol": "sh601727",
+      "name": "上海电气",
+      "price": 6.36,
+      "as_of": "2026-12-10T10:12:02+08:00",
+      "volume_shares": 45277967.0,
+      "volume_precision": "shares",
+      "age_seconds": 4.898
+    },
+    {
+      "symbol": "sz002356",
+      "name": "鹏飞绿能",
+      "price": 1.94,
+      "as_of": "2026-12-10T10:12:03+08:00",
+      "volume_shares": 5397900.0,
+      "volume_precision": "shares",
+      "age_seconds": 3.898
+    },
+    {
+      "symbol": "sh600210",
+      "name": "紫江企业",
+      "price": 6.34,
+      "as_of": "2026-12-10T10:12:01+08:00",
+      "volume_shares": 6593619.0,
+      "volume_precision": "shares",
+      "age_seconds": 5.898
+    },
+    {
+      "symbol": "sz002340",
+      "name": "格林美",
+      "price": 5.28,
+      "as_of": "2026-12-10T10:12:03+08:00",
+      "volume_shares": 11187900.0,
+      "volume_precision": "shares",
+      "age_seconds": 3.898
+    },
+    {
+      "symbol": "sh600884",
+      "name": "杉杉股份",
+      "price": 9.4,
+      "as_of": "2026-12-10T10:12:01+08:00",
+      "volume_shares": 4240400.0,
+      "volume_precision": "shares",
+      "age_seconds": 5.898
+    }
+  ],
+  "attempts": [
+    {
+      "source": "sina",
+      "trial": 1,
+      "ok": true,
+      "seconds": 2.252
+    }
+  ]
+}
