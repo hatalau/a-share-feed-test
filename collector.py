@@ -3,6 +3,7 @@ import argparse
 import datetime as dt
 import json
 import math
+import os
 import pathlib
 import re
 import time
@@ -108,8 +109,11 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('--out',default='data');p.add_argument('--history',action='store_true');p.add_argument('--skip-tencent',action='store_true');args=p.parse_args()
     out=pathlib.Path(args.out);out.mkdir(parents=True,exist_ok=True)
     q=quotes(('sina','eastmoney') if args.skip_tencent else ('tencent','sina','eastmoney'))
+    provenance={k:os.environ.get(k) for k in ('GITHUB_RUN_ID','GITHUB_SHA','GITHUB_RUN_ATTEMPT') if os.environ.get(k)}
+    q['provenance']=provenance
     (out/'quotes.json').write_text(json.dumps(q,ensure_ascii=False,indent=2))
     h=histories() if args.history else None
+    if h is not None:h['provenance']=provenance
     if h is not None:(out/'history.json').write_text(json.dumps(h,ensure_ascii=False,indent=2))
     print(json.dumps(q,ensure_ascii=False))
     if q['status']!='fresh_snapshot' or (h is not None and h['status']=='unavailable'):raise SystemExit(2)
