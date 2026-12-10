@@ -1,0 +1,44 @@
+name: Verify six-stock public feeds
+on:
+  push:
+    paths:
+      - '.github/workflows/verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: quote-validation
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test safety checks
+        run: python -m unittest discover -s . -p test_collector.py -v
+      - name: Collect primary quotes and history
+        id: primary
+        continue-on-error: true
+        run: python collector.py --out data/primary --history
+      - name: Collect without Tencent
+        id: backup
+        continue-on-error: true
+        run: python collector.py --out data/backup --skip-tencent
+      - name: Save public validation snapshots
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m 'Save read-only six-stock validation snapshots'
+            git push
+          fi
+      - name: Verify fresh primary and backup
+        if: steps.primary.outcome != 'success' || steps.backup.outcome != 'success'
+        run: exit 1
