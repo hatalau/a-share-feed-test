@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/verify.yml'
+      - 'requests/**'
   workflow_dispatch:
 permissions:
   contents: write
