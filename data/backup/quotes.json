@@ -1,61 +1,61 @@
 {
   "status": "fresh_snapshot",
   "source": "sina",
-  "received_at": "2026-12-15T10:43:15.944773+08:00",
+  "received_at": "2026-12-15T13:43:25.447755+08:00",
   "quotes": [
     {
       "symbol": "sh600838",
       "name": "上海九百",
-      "price": 9.05,
-      "as_of": "2026-12-15T10:43:10+08:00",
-      "volume_shares": 57401457.0,
+      "price": 9.07,
+      "as_of": "2026-12-15T13:43:22+08:00",
+      "volume_shares": 66230268.0,
       "volume_precision": "shares",
-      "age_seconds": 5.945
+      "age_seconds": 3.448
     },
     {
       "symbol": "sh601727",
       "name": "上海电气",
       "price": 6.18,
-      "as_of": "2026-12-15T10:43:10+08:00",
-      "volume_shares": 21092654.0,
+      "as_of": "2026-12-15T13:43:22+08:00",
+      "volume_shares": 33144454.0,
       "volume_precision": "shares",
-      "age_seconds": 5.945
+      "age_seconds": 3.448
     },
     {
       "symbol": "sz002356",
       "name": "鹏飞绿能",
       "price": 1.92,
-      "as_of": "2026-12-15T10:43:12+08:00",
-      "volume_shares": 11086300.0,
+      "as_of": "2026-12-15T13:43:21+08:00",
+      "volume_shares": 18636080.0,
       "volume_precision": "shares",
-      "age_seconds": 3.945
+      "age_seconds": 4.448
     },
     {
       "symbol": "sh600210",
       "name": "紫江企业",
-      "price": 6.82,
-      "as_of": "2026-12-15T10:43:10+08:00",
-      "volume_shares": 18665751.0,
+      "price": 6.75,
+      "as_of": "2026-12-15T13:43:22+08:00",
+      "volume_shares": 28260851.0,
       "volume_precision": "shares",
-      "age_seconds": 5.945
+      "age_seconds": 3.448
     },
     {
       "symbol": "sz002340",
       "name": "格林美",
-      "price": 5.3,
-      "as_of": "2026-12-15T10:43:12+08:00",
-      "volume_shares": 16511800.0,
+      "price": 5.34,
+      "as_of": "2026-12-15T13:43:24+08:00",
+      "volume_shares": 29762100.0,
       "volume_precision": "shares",
-      "age_seconds": 3.945
+      "age_seconds": 1.448
     },
     {
       "symbol": "sh600884",
       "name": "杉杉股份",
-      "price": 9.67,
-      "as_of": "2026-12-15T10:43:12+08:00",
-      "volume_shares": 13229500.0,
+      "price": 9.76,
+      "as_of": "2026-12-15T13:43:21+08:00",
+      "volume_shares": 22872829.0,
       "volume_precision": "shares",
-      "age_seconds": 3.945
+      "age_seconds": 4.448
     }
   ],
   "attempts": [
@@ -63,12 +63,12 @@
       "source": "sina",
       "trial": 1,
       "ok": true,
-      "seconds": 0.739
+      "seconds": 1.196
     }
   ],
   "provenance": {
-    "GITHUB_RUN_ID": "49449056934",
-    "GITHUB_SHA": "393b206cbd837f4a032945dee3943e9ec9271aaf",
+    "GITHUB_RUN_ID": "49473226910",
+    "GITHUB_SHA": "f35a1f8993065ace84cdaef942118da462dcac55",
     "GITHUB_RUN_ATTEMPT": "1"
   }
 }
