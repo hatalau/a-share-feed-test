@@ -1,61 +1,61 @@
 {
   "status": "fresh_snapshot",
   "source": "sina",
-  "received_at": "2026-12-16T09:43:23.033093+08:00",
+  "received_at": "2026-12-16T10:43:16.510419+08:00",
   "quotes": [
     {
       "symbol": "sh600838",
       "name": "上海九百",
-      "price": 8.41,
-      "as_of": "2026-12-16T09:43:20+08:00",
-      "volume_shares": 24278375.0,
+      "price": 8.35,
+      "as_of": "2026-12-16T10:43:11+08:00",
+      "volume_shares": 43997628.0,
       "volume_precision": "shares",
-      "age_seconds": 3.033
+      "age_seconds": 5.51
     },
     {
       "symbol": "sh601727",
       "name": "上海电气",
-      "price": 6.14,
-      "as_of": "2026-12-16T09:43:18+08:00",
-      "volume_shares": 3758342.0,
+      "price": 6.16,
+      "as_of": "2026-12-16T10:43:12+08:00",
+      "volume_shares": 11666071.0,
       "volume_precision": "shares",
-      "age_seconds": 5.033
+      "age_seconds": 4.51
     },
     {
       "symbol": "sz002356",
       "name": "鹏飞绿能",
-      "price": 1.89,
-      "as_of": "2026-12-16T09:43:21+08:00",
-      "volume_shares": 3248600.0,
+      "price": 1.88,
+      "as_of": "2026-12-16T10:43:15+08:00",
+      "volume_shares": 11090800.0,
       "volume_precision": "shares",
-      "age_seconds": 2.033
+      "age_seconds": 1.51
     },
     {
       "symbol": "sh600210",
       "name": "紫江企业",
-      "price": 6.76,
-      "as_of": "2026-12-16T09:43:20+08:00",
-      "volume_shares": 2719900.0,
+      "price": 6.71,
+      "as_of": "2026-12-16T10:43:11+08:00",
+      "volume_shares": 9678900.0,
       "volume_precision": "shares",
-      "age_seconds": 3.033
+      "age_seconds": 5.51
     },
     {
       "symbol": "sz002340",
       "name": "格林美",
-      "price": 5.31,
-      "as_of": "2026-12-16T09:43:21+08:00",
-      "volume_shares": 6442943.0,
+      "price": 5.35,
+      "as_of": "2026-12-16T10:43:15+08:00",
+      "volume_shares": 21816023.0,
       "volume_precision": "shares",
-      "age_seconds": 2.033
+      "age_seconds": 1.51
     },
     {
       "symbol": "sh600884",
       "name": "杉杉股份",
-      "price": 9.67,
-      "as_of": "2026-12-16T09:43:19+08:00",
-      "volume_shares": 3404200.0,
+      "price": 9.78,
+      "as_of": "2026-12-16T10:43:13+08:00",
+      "volume_shares": 12855400.0,
       "volume_precision": "shares",
-      "age_seconds": 4.033
+      "age_seconds": 3.51
     }
   ],
   "attempts": [
@@ -63,12 +63,12 @@
       "source": "sina",
       "trial": 1,
       "ok": true,
-      "seconds": 1.611
+      "seconds": 1.493
     }
   ],
   "provenance": {
-    "GITHUB_RUN_ID": "49695191561",
-    "GITHUB_SHA": "b3bbcdc990d7a2ef4ef20eab369af9df644b090c",
+    "GITHUB_RUN_ID": "49703916127",
+    "GITHUB_SHA": "2ee2250e25560f9f2cb47bcf94c6472e4453dd72",
     "GITHUB_RUN_ATTEMPT": "1"
   }
 }
