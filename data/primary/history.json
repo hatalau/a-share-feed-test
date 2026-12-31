@@ -7,16 +7,8 @@
       "symbol": "sh600838",
       "source": "tencent",
       "adjust": "qfq",
-      "through": "2026-12-29",
+      "through": "2026-12-30",
       "rows": [
-        {
-          "date": "2026-08-04",
-          "open": 7.307,
-          "close": 7.297,
-          "high": 7.377,
-          "low": 7.237,
-          "volume_shares": 5693100.0
-        },
         {
           "date": "2026-08-05",
           "open": 7.327,
@@ -808,6 +800,14 @@
           "high": 7.92,
           "low": 7.66,
           "volume_shares": 19425500.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 7.81,
+          "close": 7.57,
+          "high": 7.84,
+          "low": 7.41,
+          "volume_shares": 23595300.0
         }
       ]
     },
@@ -815,16 +815,8 @@
       "symbol": "sh601727",
       "source": "tencent",
       "adjust": "qfq",
-      "through": "2026-12-29",
+      "through": "2026-12-30",
       "rows": [
-        {
-          "date": "2026-08-04",
-          "open": 7.01,
-          "close": 6.97,
-          "high": 7.02,
-          "low": 6.93,
-          "volume_shares": 82641800.0
-        },
         {
           "date": "2026-08-05",
           "open": 6.98,
@@ -1616,6 +1608,14 @@
           "high": 5.93,
           "low": 5.83,
           "volume_shares": 30393800.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 5.91,
+          "close": 5.89,
+          "high": 5.99,
+          "low": 5.88,
+          "volume_shares": 32118100.0
         }
       ]
     },
@@ -1623,16 +1623,8 @@
       "symbol": "sz002356",
       "source": "tencent",
       "adjust": "qfq",
-      "through": "2026-12-29",
+      "through": "2026-12-30",
       "rows": [
-        {
-          "date": "2026-08-04",
-          "open": 2.67,
-          "close": 2.69,
-          "high": 2.69,
-          "low": 2.65,
-          "volume_shares": 15602000.0
-        },
         {
           "date": "2026-08-05",
           "open": 2.69,
@@ -2424,6 +2416,14 @@
           "high": 1.67,
           "low": 1.61,
           "volume_shares": 18284900.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1.65,
+          "close": 1.57,
+          "high": 1.66,
+          "low": 1.53,
+          "volume_shares": 30925300.0
         }
       ]
     },
@@ -2431,16 +2431,8 @@
       "symbol": "sh600210",
       "source": "tencent",
       "adjust": "qfq",
-      "through": "2026-12-29",
+      "through": "2026-12-30",
       "rows": [
-        {
-          "date": "2026-08-04",
-          "open": 6.39,
-          "close": 6.27,
-          "high": 6.39,
-          "low": 6.26,
-          "volume_shares": 16895300.0
-        },
         {
           "date": "2026-08-05",
           "open": 6.28,
@@ -3232,6 +3224,14 @@
           "high": 6.94,
           "low": 6.82,
           "volume_shares": 14502600.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 6.88,
+          "close": 6.94,
+          "high": 6.96,
+          "low": 6.87,
+          "volume_shares": 16301200.0
         }
       ]
     },
@@ -3239,16 +3239,8 @@
       "symbol": "sz002340",
       "source": "tencent",
       "adjust": "qfq",
-      "through": "2026-12-29",
+      "through": "2026-12-30",
       "rows": [
-        {
-          "date": "2026-08-04",
-          "open": 6.698,
-          "close": 6.718,
-          "high": 6.738,
-          "low": 6.638,
-          "volume_shares": 87707500.0
-        },
         {
           "date": "2026-08-05",
           "open": 6.678,
@@ -4040,6 +4032,14 @@
           "high": 5.33,
           "low": 5.15,
           "volume_shares": 63782700.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 5.18,
+          "close": 5.26,
+          "high": 5.32,
+          "low": 5.17,
+          "volume_shares": 69664500.0
         }
       ]
     },
@@ -4047,16 +4047,8 @@
       "symbol": "sh600884",
       "source": "tencent",
       "adjust": "qfq",
-      "through": "2026-12-29",
+      "through": "2026-12-30",
       "rows": [
-        {
-          "date": "2026-08-04",
-          "open": 12.61,
-          "close": 12.68,
-          "high": 12.79,
-          "low": 12.58,
-          "volume_shares": 44615000.0
-        },
         {
           "date": "2026-08-05",
           "open": 12.61,
@@ -4848,14 +4840,22 @@
           "high": 9.74,
           "low": 9.36,
           "volume_shares": 26707500.0
+        },
+        {
+          "date": "2026-12-30",
+          "open": 9.45,
+          "close": 9.57,
+          "high": 9.75,
+          "low": 9.38,
+          "volume_shares": 30531300.0
         }
       ]
     }
   ],
   "attempts": [],
   "provenance": {
-    "GITHUB_RUN_ID": "52696891272",
-    "GITHUB_SHA": "83230d3764b5d18552326fb7fc953c30a89779c2",
+    "GITHUB_RUN_ID": "52880722902",
+    "GITHUB_SHA": "98cf6e88c643ec3ffe901b08fbd068fb30f6e503",
     "GITHUB_RUN_ATTEMPT": "1"
   }
 }
